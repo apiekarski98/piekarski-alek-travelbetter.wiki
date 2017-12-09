@@ -1,4 +1,4 @@
-![UML Diagram](https://imgur.com/a/9xIy5)
+![UML Diagram](https://github.com/apiekarski98/piekarski-alek-travelbetter/blob/master/UML%20Diagram.png)
 
 * A user will be either an admin or a regular user.
 * Users can post to TravelBetter where they detail their experiences in different locations.
