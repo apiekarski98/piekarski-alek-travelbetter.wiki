@@ -5,5 +5,7 @@ This repository is specifically for the web development class (CS5610).
 # Links
 
 [Heroku](https://piekarski-alek-travelbetter.herokuapp.com/)
+
 [Assignment Github](https://github.com/apiekarski98/webdev-piekarski-alek)
+
 [Project Github](https://github.com/apiekarski98/piekarski-alek-travelbetter)
