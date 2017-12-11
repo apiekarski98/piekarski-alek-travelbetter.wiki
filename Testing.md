@@ -14,6 +14,6 @@ An admin can create users. In order to do this, log in as admin/admin. You will 
 
 An admin can see all users. In order to do this, log in as admin/admin. You will be brought to the user profile page. From here, click on "Users". The page with the list of users will be displayed.
 
-An admin can delete users. In order to do this, log in as admin/admin. You will be brought to the user profile page. From here, click on "Users". The page with the list of users will be displayed. Because this is an admin account, there should be an "x" to the right of the name. Clicking on this will remove the user from the system.
+An admin can delete users. In order to do this, log in as admin/admin. You will be brought to the user profile page. From here, click on "Users". The page with the list of users will be displayed. Clicking on this will bring you to an update user page. From here, click "Delete". Clicking on this will remove the user from the system.
 
 An admin can update users. In order to do this, log in as admin/admin. You will be brought to the user profile page. From here, click on "Users". The page with the list of users will be displayed. Clicking on this will bring you to an update user page. From here, enter all details for the new and click "Update".
