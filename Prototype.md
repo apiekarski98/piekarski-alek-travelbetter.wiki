@@ -1,1 +1,3 @@
-To be completed.
+Users will be able to create posts and comment on posts about different countries. Currently, users can follow one another. In order to do this, log in as alice/alice. Once logged in, you will see the profile page. Click on the "Users" button. This will lead you to a page displaying a list of users in the system. On the right hand side of the list will be a silhouette. Clicking on this figure will follow the user whose name appears in the same row.
+
+Users are able to add countries they want to visit to a "WishList". In order to do this, log in as alice/alice. You will be brought to the profile page. From here, click on the "Search" button. This will lead you to the search page. Type in "France" and click "Search". Because you are logged in, a "WishList" button will appear to the right of "France". Click this and the country will be added to alice's WishList.
